@@ -79,27 +79,14 @@ pip install --no-deps -e .
 pytest            # add requirements/serve.txt to run a GGUF model locally
 ```
 
-### Data
+### Dataset
 
-```bash
-bash scripts/download_spider.sh        # into data/spider, about 206 MB download
-```
+SchemaPilot's training and evaluation workflow uses the **Spider 1.0** text-to-SQL benchmark.
+The dataset is not bundled with this repository. Obtain it through the official
+[Spider project page](https://yale-lily.github.io/spider) and follow its terms:
+**CC BY-SA 4.0**.
 
-Source: the official Spider page, <https://yale-lily.github.io/spider> (Google Drive file
-`1403EGqzIDoHMdQF4c9Bkyl7dZLZ5Wt6J`). If Drive refuses, the script prints manual steps; a local
-zip works through `SPIDER_ZIP=/path/to/spider_data.zip`. Spider is CC BY-SA 4.0.
-
-The Hub dataset `xlangai/spider` contains `train_spider` (7,000) and dev (1,034) but **not**
-`train_others` (1,659), and has no parsed SQL. Both are read from the official release.
-
-| Split | Examples | Databases |
-|---|---:|---:|
-| train (train_spider + train_others, minus val) | 8,230 | 135 |
-| val (about 5% of train, held out **by database**, seed 42) | 429 | 11 |
-| dev (test) | 1,034 | 20 |
-
-With the Qwen tokenizer and a 1,400-token schema budget, no example exceeds 2,048 tokens, so
-nothing is dropped (training still checks and reports the count).
+No Google Drive file IDs or direct dataset-download links are published here.
 
 ## Train on Kaggle
 
