@@ -19,6 +19,7 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 sys.path.insert(0, str(ROOT / "src"))
 sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(HERE))
 
 from samples.download_chinook import ensure_chinook  # noqa: E402
 from text2sql.serve.db_loader import (  # noqa: E402
