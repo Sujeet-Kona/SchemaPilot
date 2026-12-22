@@ -8,10 +8,9 @@ execution accuracy against zero-shot and few-shot baselines on databases never s
 and serve the result as a demo where anyone can upload a SQLite file or CSVs and ask questions in
 English.
 
-**Demo:** [Hugging Face Space](https://huggingface.co/spaces/Rishabh763/text2sql-qlora) ·
-**Adapter:** [Rishabh763/text2sql-qwen2.5-coder-1.5b-spider-qlora](https://huggingface.co/Rishabh763/text2sql-qwen2.5-coder-1.5b-spider-qlora) ·
-**GGUF:** [Rishabh763/text2sql-qwen2.5-coder-1.5b-spider-gguf](https://huggingface.co/Rishabh763/text2sql-qwen2.5-coder-1.5b-spider-gguf)
-**My GGUF mirror:** [Sujith777/SchemaPilot-GGUF](https://huggingface.co/Sujith777/SchemaPilot-GGUF) · `text2sql-qwen2.5-coder-1.5b-Q4_K_M.gguf`
+**GGUF model:** [Sujith777/SchemaPilot-GGUF](https://huggingface.co/Sujith777/SchemaPilot-GGUF) · `text2sql-qwen2.5-coder-1.5b-Q4_K_M.gguf`
+
+The GGUF is a mirrored model artifact; it was not trained by this repository's maintainer.
 
 **Headline.** On Spider dev (1,034 questions, 20 databases unseen in training), QLoRA with 1.18% of
 the parameters trainable lifts execution accuracy from **63.1% to 70.3%** (test-suite **57.3% to
