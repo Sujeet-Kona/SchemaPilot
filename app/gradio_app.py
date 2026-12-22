@@ -10,6 +10,7 @@ On a Space this file is ``app.py`` (see ``scripts/deploy_space.py``). The model 
 
 from __future__ import annotations
 
+import os
 import sys
 from pathlib import Path
 from typing import Any
@@ -145,8 +146,12 @@ def build_app(service: QueryService, store: SessionStore, sample_db: Path) -> gr
 def main() -> None:
     """Launch the demo."""
     demo = build_app(load_default_service(), SessionStore(), ensure_chinook())
-    # The host comes from GRADIO_SERVER_NAME (set by Spaces), else Gradio's local default.
-    demo.queue(max_size=20).launch(max_file_size=MAX_UPLOAD_BYTES)
+    port = int(os.environ.get("PORT", "7860"))
+    demo.queue(max_size=20).launch(
+        server_name="0.0.0.0",
+        server_port=port,
+        max_file_size=MAX_UPLOAD_BYTES,
+    )
 
 
 if __name__ == "__main__":
