@@ -1,4 +1,7 @@
-# text2sql-qlora
+# SchemaPilot
+
+**Maintainer:** Sujeet Kona
+
 
 Fine-tune **Qwen2.5-Coder-1.5B-Instruct** (or 0.5B) with 4-bit **QLoRA** on **Spider 1.0**, measure
 execution accuracy against zero-shot and few-shot baselines on databases never seen in training,
