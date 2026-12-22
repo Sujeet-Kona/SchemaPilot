@@ -1,3 +1,0 @@
-# Streamlit demo runtime. Keeps the existing Gradio/API dependencies available.
--r serve.txt
-streamlit>=1.40,<2.0
