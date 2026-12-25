@@ -4,7 +4,7 @@
 import { Wllama } from "https://cdn.jsdelivr.net/npm/@wllama/wllama@3.6.1/esm/index.js";
 
 const MODEL_URL =
-  "https://huggingface.co/Rishabh763/text2sql-qwen2.5-coder-1.5b-spider-gguf/resolve/main/" +
+  "https://huggingface.co/Sujith777/SchemaPilot-GGUF/resolve/main/" +
   "text2sql-qwen2.5-coder-1.5b-Q4_K_M.gguf";
 const WLLAMA_WASM = "https://cdn.jsdelivr.net/npm/@wllama/wllama@3.6.1/esm/wasm/wllama.wasm";
 const SQLJS_BASE = "https://cdnjs.cloudflare.com/ajax/libs/sql.js/1.10.3/";
