@@ -1,5 +1,5 @@
 ---
-title: Text-to-SQL QLoRA
+title: SchemaPilot — Text-to-SQL
 emoji: 🗃️
 colorFrom: blue
 colorTo: green
@@ -14,7 +14,7 @@ custom_headers:
   cross-origin-resource-policy: cross-origin
 ---
 
-# Text-to-SQL QLoRA demo (runs in your browser)
+# SchemaPilot — Text-to-SQL demo (runs in your browser)
 
 Qwen2.5-Coder-1.5B-Instruct fine-tuned with QLoRA on Spider, as a Q4_K_M GGUF. The model runs in the
 browser with [wllama](https://github.com/ngxson/wllama) (llama.cpp compiled to WebAssembly, WebGPU
