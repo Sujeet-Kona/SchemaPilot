@@ -57,10 +57,8 @@
 </head>
 <body>
 <main>
-  <h1>Text-to-SQL with QLoRA</h1>
-  <p class="lead">Ask a question in English about a database. Qwen2.5-Coder-1.5B, fine-tuned with QLoRA on
-    Spider (70.3% execution accuracy on unseen databases), runs entirely in your browser. Nothing you
-    upload leaves your computer.</p>
+  <h1>SchemaPilot — Text-to-SQL</h1>
+  <p class="lead">Ask questions in English about a SQLite database. The QLoRA training run reached 70.3% execution accuracy on Spider dev; this browser demo uses a quantized GGUF artifact that has not been benchmarked separately. Your uploads stay in your browser.</p>
 
   <section id="model-section">
     <h2>1. Load the model</h2>
@@ -101,7 +99,7 @@
   <footer>
     Only one read-only SELECT is run, capped at 500 rows and 5 seconds. The model can be wrong, so
     check the SQL before relying on an answer.
-    Model: <a href="https://huggingface.co/Rishabh763/text2sql-qwen2.5-coder-1.5b-spider-gguf">GGUF</a> ·
+    Model: <a href="https://huggingface.co/Sujith777/SchemaPilot-GGUF">GGUF</a> ·
     <a href="https://huggingface.co/Rishabh763/text2sql-qwen2.5-coder-1.5b-spider-qlora">LoRA adapter</a> ·
     Sample data: <a href="https://github.com/lerocha/chinook-database">Chinook</a> (MIT).
   </footer>
