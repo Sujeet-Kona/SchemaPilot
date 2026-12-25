@@ -51,7 +51,7 @@ def main(argv: list[str] | None = None) -> None:
     )
     parser.add_argument("--out", type=Path, default=ROOT / "build" / "static_space")
     parser.add_argument("--push", action="store_true")
-    parser.add_argument("--space", default="text2sql-qlora")
+    parser.add_argument("--space", default="schemapilot-demo")
     parser.add_argument("--private", action="store_true")
     args = parser.parse_args(argv)
     folder = build(args.out)
